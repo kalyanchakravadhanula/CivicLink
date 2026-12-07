@@ -1,0 +1,313 @@
+
+/* =========================================================
+   CivicLink — Navigation Bar
+   Consistent civic-green design system
+   ========================================================= */
+
+.navbar {
+  position: relative;
+  z-index: 100;
+  width: 100%;
+  background: #ffffff;
+  border-bottom: 1px solid #e5ebe7;
+  color: #173b2b;
+}
+
+.navbar *,
+.navbar *::before,
+.navbar *::after {
+  box-sizing: border-box;
+}
+
+.navbar__container {
+  width: min(100% - 48px, 1440px);
+  min-height: 76px;
+  margin-inline: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+}
+
+.navbar__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+  color: #176b42;
+  text-decoration: none;
+}
+
+.navbar__brand img {
+  display: block;
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+}
+
+.navbar__brand-name {
+  color: #174b33;
+  font-size: 23px;
+  font-weight: 750;
+  letter-spacing: -0.7px;
+  line-height: 1.1;
+}
+
+.navbar__links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 26px;
+}
+
+.navbar__links a {
+  position: relative;
+  padding-block: 10px;
+  color: #47574e;
+  font-size: 14px;
+  font-weight: 550;
+  text-decoration: none;
+  transition: color 180ms ease;
+}
+
+.navbar__links a:hover,
+.navbar__links a.active {
+  color: #16834a;
+}
+
+.navbar__links a.active::after {
+  position: absolute;
+  right: 0;
+  bottom: 2px;
+  left: 0;
+  height: 2px;
+  border-radius: 2px;
+  background: #16834a;
+  content: "";
+}
+
+.navbar__actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.navbar__actions a,
+.navbar__actions button {
+  min-height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 0 16px;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 650;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    background-color 180ms ease,
+    border-color 180ms ease,
+    color 180ms ease;
+}
+
+.navbar__login {
+  background: transparent;
+  color: #176b42;
+}
+
+.navbar__login:hover {
+  background: #eff8f1;
+}
+
+.navbar__register {
+  background: #16834a;
+  color: #ffffff;
+}
+
+.navbar__register:hover {
+  background: #116b3b;
+}
+
+.navbar__menu-button {
+  display: none;
+  width: 42px;
+  min-width: 42px;
+  padding: 0;
+  border-color: #dce7df !important;
+  background: #ffffff;
+  color: #176b42;
+}
+
+.navbar a:focus-visible,
+.navbar button:focus-visible {
+  outline: 3px solid #9bd5ae;
+  outline-offset: 3px;
+}
+
+/* Tablet and mobile */
+@media (max-width: 900px) {
+  .navbar__container {
+    width: min(100% - 32px, 1440px);
+    min-height: 68px;
+    gap: 16px;
+  }
+
+  .navbar__brand-name {
+    font-size: 21px;
+  }
+
+  .navbar__links {
+    gap: 16px;
+  }
+
+  .navbar__links a {
+    font-size: 13px;
+  }
+
+  .navbar__actions {
+    gap: 8px;
+  }
+
+  .navbar__actions a {
+    padding-inline: 12px;
+  }
+}
+
+@media (max-width: 680px) {
+  .navbar__container {
+    position: relative;
+    min-height: 66px;
+    gap: 12px;
+  }
+
+  .navbar__brand {
+    gap: 9px;
+  }
+
+  .navbar__brand img {
+    width: 36px;
+    height: 36px;
+  }
+
+  .navbar__brand-name {
+    font-size: 20px;
+  }
+
+  .navbar__menu-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 23px !important;
+  }
+
+  .navbar__links {
+    position: absolute;
+    top: calc(100% + 1px);
+    right: -16px;
+    left: -16px;
+    display: none;
+    align-items: stretch;
+    gap: 0;
+    padding: 10px 16px 16px;
+    border-bottom: 1px solid #e1e9e3;
+    background: #ffffff;
+    box-shadow: 0 12px 24px rgb(20 50 30 / 9%);
+  }
+
+  .navbar__links.is-open {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .navbar__links a {
+    padding: 13px 8px;
+    font-size: 15px;
+  }
+
+  .navbar__links a.active::after {
+    right: auto;
+    bottom: 6px;
+    left: 8px;
+    width: 28px;
+  }
+
+  .navbar__actions {
+    margin-left: auto;
+  }
+
+  .navbar__actions a {
+    min-height: 36px;
+    padding-inline: 10px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 420px) {
+  .navbar__container {
+    width: calc(100% - 24px);
+    gap: 8px;
+  }
+
+  .navbar__brand-name {
+    font-size: 18px;
+  }
+
+  .navbar__brand img {
+    width: 32px;
+    height: 32px;
+  }
+
+  .navbar__actions {
+    gap: 6px;
+  }
+
+  .navbar__actions a {
+    padding-inline: 8px;
+    font-size: 12px;
+  }
+
+  .navbar__links {
+    right: -12px;
+    left: -12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .navbar *,
+  .navbar *::before,
+  .navbar *::after {
+    scroll-behavior: auto !important;
+    transition: none !important;
+  }
+}
+
+
+/* Role accents are subtle navigation cues; CivicLink's green brand remains shared. */
+.civic-header[data-role="ADMIN"] { --role-accent: #334155; }
+.civic-header[data-role="AUTHORITY"],
+.civic-header[data-role="DISTRICT_AUTHORITY"],
+.civic-header[data-role="HIGHER_AUTHORITY"],
+.civic-header[data-role="REPRESENTATIVE"],
+.civic-header[data-role="MINISTER"],
+.civic-header[data-role="CHIEF_MINISTER"] { --role-accent: #0F766E; }
+.civic-header[data-role="DEPT_HEAD"] { --role-accent: #2563A6; }
+.civic-header[data-role="OFFICER"],
+.civic-header[data-role="FIELD_EMPLOYEE"] { --role-accent: #158A4C; }
+.civic-header[data-role="CITIZEN"] { --role-accent: #B7791F; }
+.civic-header[data-role] .civic-header__public-link[aria-current="page"] {
+  color: var(--role-accent, #158A4C);
+  border-bottom-color: var(--role-accent, #158A4C);
+}
+.civic-header[data-role] .role-chip {
+  border-color: color-mix(in srgb, var(--role-accent, #158A4C) 28%, transparent);
+  color: var(--role-accent, #158A4C);
+}
+.civic-header[data-role] .civic-header__icon-btn:focus-visible,
+.civic-header[data-role] .civic-header__dropdown-item:focus-visible {
+  outline-color: var(--role-accent, #158A4C);
+}

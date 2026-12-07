@@ -1,0 +1,92 @@
+
+# ==========================================
+# CivicLink - Git Ignore Configuration
+# ==========================================
+
+# ------------------------------------------
+# Environment variables and secrets
+# ------------------------------------------
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# ------------------------------------------
+# Local databases
+# ------------------------------------------
+backend/db.sqlite3
+*.sqlite3
+*.sqlite3-journal
+*.db
+
+# ------------------------------------------
+# Demo credentials and private data
+# ------------------------------------------
+accounts/demo_accounts.txt
+demo_credentials/
+
+# ------------------------------------------
+# Python dependencies and virtual environments
+# ------------------------------------------
+.venv/
+venv/
+env/
+backend/.venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# ------------------------------------------
+# Python testing, coverage and type checking
+# ------------------------------------------
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ------------------------------------------
+# Node.js dependencies
+# ------------------------------------------
+node_modules/
+frontend/node_modules/
+
+# ------------------------------------------
+# Frontend build output
+# ------------------------------------------
+dist/
+build/
+frontend/dist/
+frontend/build/
+
+# ------------------------------------------
+# Django generated files and uploads
+# ------------------------------------------
+backend/staticfiles/
+backend/media/
+
+# ------------------------------------------
+# Logs and temporary files
+# ------------------------------------------
+*.log
+*.tmp
+*.bak
+
+# ------------------------------------------
+# IDE and editor settings
+# ------------------------------------------
+.vscode/
+.idea/
+*.suo
+*.user
+
+# ------------------------------------------
+# Operating system files
+# ------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
